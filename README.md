@@ -2,9 +2,35 @@
 End-to-end reporting architecture built with Salesforce, Azure Databricks, Lakeflow pipelines and Power BI semantic models.
 
 ## Introduction
-This proof of concept showcases an end-to-end data engineering pipeline from Salesforce to Power BI. Salesforce data is ingested into Azure Databricks, transformed into reporting-ready datasets, and exposed through a Power BI semantic model to answer business and operational questions with improved scalability, governance, and performance.
+This project demonstrates a proof-of-concept reporting platform integrating Salesforce, Azure Databricks, and Power BI, showcasing an end-to-end data engineering pipeline for business and operational reporting. Salesforce operational data is ingested into Azure Databricks using Lakeflow Connect, governed through Unity Catalog, transformed into reporting-ready datasets, and exposed through a Power BI semantic model to deliver scalable, high-performance analytics and support data-driven decision-making. All datasets, metrics, and screenshots included in this repository have been anonymised or replaced with representative sample data for demonstration purposes.
 
 ## Architecture
-![Project Architecture](jpeg.jpg)
 
-##Technology Used
+
+## Technology Used
+1. Scripting language
+   - SQL
+2. Cloud Platform
+   - Microsoft Azure
+3. Source System
+   - Salesforce
+4. Data Engineering
+   - Azure Databricks
+   - Databricks Lakeflow Connect
+   - Databricks SQL Warehouse
+   - Unity Catalogue
+5. Data Modelling
+   - Star schema
+   - Power Bi semantic models
+6. Business intelligence
+   - Power BI Desktop
+   - Power BI service
+7. Security & Governance
+   - Microsoft Entra ID
+   - Unity Catalog
+8. Development Tools
+   - GitHub
+  
+## Dataset Used
+
+    
