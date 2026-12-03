@@ -5,7 +5,7 @@ End-to-end reporting architecture built with Salesforce, Azure Databricks, Lakef
 This project demonstrates a proof-of-concept reporting platform integrating Salesforce, Azure Databricks, and Power BI, showcasing an end-to-end data engineering pipeline for business and operational reporting. Salesforce operational data is ingested into Azure Databricks using Lakeflow Connect, governed through Unity Catalog, transformed into reporting-ready datasets, and exposed through a Power BI semantic model to deliver scalable, high-performance analytics and support data-driven decision-making. All datasets, metrics, and screenshots included in this repository have been anonymised or replaced with representative sample data for demonstration purposes.
 
 ## Architecture
-![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
+
 
 ## Technology Used
 1. Scripting language
